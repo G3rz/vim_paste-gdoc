@@ -1,4 +1,4 @@
-# vim_paste-gdoc
+# vim_g3-paste-gdoc
 
 Neovim plugin pro vlozeni a vycisteni HTML z Google Docs clipboardu.
 
@@ -11,7 +11,7 @@ Neovim plugin pro vlozeni a vycisteni HTML z Google Docs clipboardu.
 ## Struktura
 
 ```text
-vim_paste-gdoc/
+vim_g3-paste-gdoc/
 ├─ README.md
 ├─ assets/
 │  ├─ clean_gdoc_html.js
@@ -28,7 +28,7 @@ Do sveho LazyVim configu pridej plugin spec:
 ```lua
 return {
   {
-    "USERNAME/vim_paste-gdoc",
+    "G3rz/vim_g3-paste-gdoc",
     config = function()
       require("g3_vim_paste_gdoc").setup()
     end,
