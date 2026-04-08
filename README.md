@@ -17,7 +17,7 @@ vim_g3-paste-gdoc/
 │  ├─ clean_gdoc_html.js
 │  └─ winclip.exe
 └─ lua/
-   └─ g3_vim_paste_gdoc/
+   └─ g3_paste_gdoc/
       └─ init.lua
 ```
 
@@ -30,7 +30,7 @@ return {
   {
     "G3rz/vim_g3-paste-gdoc",
     config = function()
-      require("g3_vim_paste_gdoc").setup()
+      require("g3_paste_gdoc").setup()
     end,
   },
 }
@@ -44,7 +44,7 @@ return {
 ## Konfigurace
 
 ```lua
-require("g3_vim_paste_gdoc").setup({
+require("g3_paste_gdoc").setup({
   keymap = "<M-V>",
   command = "G3PasteGDocHtml",
 })
@@ -53,7 +53,7 @@ require("g3_vim_paste_gdoc").setup({
 Mapovani nebo command lze vypnout:
 
 ```lua
-require("g3_vim_paste_gdoc").setup({
+require("g3_paste_gdoc").setup({
   keymap = false,
   command = false,
 })

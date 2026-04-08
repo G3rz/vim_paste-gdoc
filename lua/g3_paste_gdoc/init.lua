@@ -17,7 +17,7 @@ local function resolve_asset(filename)
 end
 
 local function notify(msg, level)
-  vim.notify(msg, level or vim.log.levels.INFO, { title = "g3_vim_paste-gdoc" })
+  vim.notify(msg, level or vim.log.levels.INFO, { title = "g3_paste_gdoc" })
 end
 
 local function system_with_timeout(cmd, timeout_ms)
